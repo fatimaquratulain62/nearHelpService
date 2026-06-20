@@ -1,0 +1,82 @@
+{
+  "project_info": {
+    "project_number": "624373150874",
+    "project_id": "nearhelp-52d59",
+    "storage_bucket": "nearhelp-52d59.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:624373150874:android:bfb7f03403fb8f9c5f5b23",
+        "android_client_info": {
+          "package_name": "com.example.NearHelp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "624373150874-p1ea0p90sde8lj65hk87n3oidfob0t3b.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCvSE72Yuo5Mdl9BcDEbEFeh0AQQ5KmNGo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "624373150874-p1ea0p90sde8lj65hk87n3oidfob0t3b.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "624373150874-22r5h277nojb7j9ujmgn59g7hso1a0uj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.nearhelp.nearhelp"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:624373150874:android:0f71c8429da87cb65f5b23",
+        "android_client_info": {
+          "package_name": "com.nearhelp.nearhelp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "624373150874-p1ea0p90sde8lj65hk87n3oidfob0t3b.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCvSE72Yuo5Mdl9BcDEbEFeh0AQQ5KmNGo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "624373150874-p1ea0p90sde8lj65hk87n3oidfob0t3b.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "624373150874-22r5h277nojb7j9ujmgn59g7hso1a0uj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.nearhelp.nearhelp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
